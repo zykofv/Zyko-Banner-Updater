@@ -1,0 +1,5 @@
+{
+  "version": "2.3",
+  "download_url": "",
+  "release_notes": "Improved logging with separate timestamped log files and automatic cleanup."
+}
