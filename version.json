@@ -1,5 +1,6 @@
 {
   "version": "2.4",
-  "download_url": "",
+  "download_url": "https://github.com/zykofv/Zyko-Banner-Updater/releases/download/v2.4/ZykoBannerUpdater_v2.4.zip",
   "release_notes": "Improved update checking and fixed automatic update-check startup."
 }
+
