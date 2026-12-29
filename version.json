@@ -1,5 +1,5 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "download_url": "",
-  "release_notes": "Improved logging with separate timestamped log files and automatic cleanup."
+  "release_notes": "Improved update checking and fixed automatic update-check startup."
 }
